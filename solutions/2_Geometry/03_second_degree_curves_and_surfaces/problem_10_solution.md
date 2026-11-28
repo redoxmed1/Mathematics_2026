@@ -101,7 +101,7 @@ This surface curves upward in the x-direction and downward in the y-direction.
 
 **Sketches of the two surfaces**
 
-![Paraboloids](images/exercise10_paraboloids.svg)
+![Paraboloids](exercise_10_sketch.png)
 
 **Final Answer**
 
@@ -111,7 +111,7 @@ z = x² + y²
 
 is an upward-opening circular paraboloid. Its horizontal cross-sections are circles.
 
-The second surface:
+The second surface: 
 
 z = x² - y²
 

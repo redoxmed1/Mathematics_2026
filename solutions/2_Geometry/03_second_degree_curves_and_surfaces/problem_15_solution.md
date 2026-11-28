@@ -195,9 +195,9 @@ It is an elliptic double cone.
 
 **Sketch of the elliptic double cone**
 
-![Elliptic double cone](images/exercise15_elliptic_double_cone.svg)
+![Elliptic double cone](exercise_15_sketch.png)
 
-**Final Answer**
+**Final Answer** 
 
 First equation:
 

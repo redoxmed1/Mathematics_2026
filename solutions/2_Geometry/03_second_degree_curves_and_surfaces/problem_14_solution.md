@@ -122,7 +122,7 @@ x = -2
 
 The cross-section consists of two parallel lines in the xz-plane.
 
-**Description**
+**Description** 
 
 The surface extends vertically along the z-axis.
 
@@ -132,7 +132,7 @@ It is a circular cylinder.
 
 **Sketches of the cone and cylinder**
 
-![Cone and cylinder](images/exercise14_cone_cylinder.svg)
+![Cone and cylinder](exercise_14_sketch.png)
 
 **Final Answer**
 

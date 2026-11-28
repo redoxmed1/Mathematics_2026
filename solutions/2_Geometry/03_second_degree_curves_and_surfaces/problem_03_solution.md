@@ -71,9 +71,9 @@ The horizontal semiaxis is longer than the vertical semiaxis.
 
 **Sketch of the ellipse**
 
-![Ellipse](images/exercise03_ellipse.svg)
+![Ellipse](exercise_03_sketch.png)
 
-**Final Answer**
+**Final Answer** 
 
 - Center: C = (0, 0)
 - Horizontal semiaxis: 5

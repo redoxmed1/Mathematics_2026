@@ -68,8 +68,8 @@ The points (3, 6) and (3, -6) can be used to draw the sketch.
 
 **Sketch of the parabola**
 
-![Parabola](images/exercise04_parabola.svg)
+![Parabola](exercise_04_sketch.png)
 
-**Final Answer**
+**Final Answer** 
 
 The parabola opens to the right, has its vertex at the origin, and is symmetric about the x-axis.

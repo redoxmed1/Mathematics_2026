@@ -17,7 +17,7 @@ For each equation, identify the type of curve, its important geometric features,
 
 ## 1. Circle
 
-Given:
+Given: 
 
 $$x^2+y^2=9$$
 

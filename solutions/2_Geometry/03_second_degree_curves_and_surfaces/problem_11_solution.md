@@ -119,9 +119,9 @@ This is a two-sheet hyperboloid.
 
 **Sketches of the two hyperboloids**
 
-![Hyperboloids](images/exercise11_hyperboloids.svg)
+![Hyperboloids](exercise_11_sketch.png)
 
-**Final Answer**
+**Final Answer** 
 
 For the first surface:
 

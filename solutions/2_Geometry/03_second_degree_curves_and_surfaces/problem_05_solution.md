@@ -65,9 +65,9 @@ The branches approach these lines but never touch them.
 
 **Sketch of the hyperbola**
 
-![Hyperbola](images/exercise05_hyperbola.svg)
+![Hyperbola](exercise_05_sketch.png)
 
-**Final Answer**
+**Final Answer** 
 
 - Center: C = (0, 0)
 - a = 4

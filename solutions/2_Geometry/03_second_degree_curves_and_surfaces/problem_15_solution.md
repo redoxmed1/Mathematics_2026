@@ -88,7 +88,7 @@ Vertical vertices:
 
 **Sketch of the ellipse**
 
-![Ellipse](images/exercise15_ellipse.svg)
+![Ellipse](exercise_15_sketchh.png.png)
 
 **Conclusion for Part 1**
 
@@ -195,7 +195,7 @@ It is an elliptic double cone.
 
 **Sketch of the elliptic double cone**
 
-![Elliptic double cone](exercise_15_sketch.png)
+![Elliptic double cone](exercise_15_sketch.png.png)
 
 **Final Answer** 
 

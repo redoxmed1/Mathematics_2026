@@ -61,7 +61,7 @@ The function is decreasing on **(−∞, 2)** and **(2, ∞)**. The intervals mu
 
 ### 6. Graph
 
-![Graph for Problem 3](problem_03_graph.png)
+![Graph for Problem 3](problem_03_graph.png) 
 
 ### Final result 
 

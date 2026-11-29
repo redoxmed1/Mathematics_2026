@@ -44,7 +44,7 @@ The vertex form directly identifies the lowest point of the parabola. The deriva
 
 ### 4. Graph
 
-![Graph for Problem 2](problem_02_graph.png)
+![Graph for Problem 2](problem_02_graph.png) 
 
 ### Final result 
 

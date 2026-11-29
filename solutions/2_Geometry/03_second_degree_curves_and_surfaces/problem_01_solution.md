@@ -158,7 +158,7 @@ The branches approach these lines as they extend farther from the center, but th
 
 ### Sketch
 
-![Hyperbola graph](exercise_01_parabola.png)
+![Hyperbola graph](exercise_01_hyperbola.png)
 **Conclusion:** The equation represents a horizontal hyperbola centered at the origin, with vertices $(\pm3,0)$ and asymptotes $y=\pm\frac{2}{3}x$.
 
 ---

@@ -66,7 +66,7 @@ Inflection points:
 
 ### 4. Graph
 
-![Graph for Problem 8](images/problem_08_graph.png)
+![Graph for Problem 8](problem_08_graph.png)
 
 ### Final result
 

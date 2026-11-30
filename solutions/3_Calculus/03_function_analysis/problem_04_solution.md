@@ -57,7 +57,7 @@ The function is undefined at −1 and 1. It is not continuous across those point
 
 ### 6. Graph
 
-![Graph for Problem 4](images/problem_04_graph.png)
+![Graph for Problem 4](problem_04_graph.png)
 
 ### Final result 
 

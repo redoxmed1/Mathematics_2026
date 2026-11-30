@@ -68,7 +68,7 @@ Inflection points:
 
 ![Graph for Problem 8](images/problem_08_graph.png)
 
-### Final result 
+### Final result   
 
 - Local minima: **(−√2, −4)** and **(√2, −4)**
 - Local maximum: **(0, 0)**

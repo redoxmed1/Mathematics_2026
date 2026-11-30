@@ -14,7 +14,11 @@ First sketch x² − 4, then explain the effect of the absolute value. Indicate 
 
 Let h(x) = x² − 4. This is an upward-opening parabola with vertex (0, −4) and zeros at x = −2 and x = 2.
 
-### 2. Apply the absolute value
+Initial sketch of the original function, before applying the absolute value:
+
+![Initial graph of y = x² − 4](problem_12_initial_sketch.png)
+
+### 2. Apply the absolute value 
 
 The absolute value leaves nonnegative parts unchanged and reflects negative parts across the x-axis.
 
@@ -62,11 +66,11 @@ The points **(−2, 0)** and **(2, 0)** are sharp local and absolute minima. The
 
 At x = −2 and x = 2, the graph has sharp corners. The tangent direction changes abruptly, so there is no single derivative at either point. These are cusp-like corners created by reflecting the part of the original parabola that was below the x-axis.
 
-### 6. Graph
+### 6. Final graph after the absolute-value transformation
 
-![Graph for Problem 12](images/problem_12_graph.png)
+![Final graph for Problem 12](images/problem_12_graph.png)
 
-### Final result 
+### Final result
 
 - Domain: all real numbers.
 - Derivative does not exist at **x = −2** and **x = 2**.

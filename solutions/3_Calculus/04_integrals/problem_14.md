@@ -28,7 +28,7 @@ The function has two pieces:
 
 At x = 1, the first expression approaches 2 and the second expression equals 2, so the graph joins at (1, 2).
 
-![Graph of the piecewise-defined function](images/problem_14_piecewise_graph.png)
+![Graph of the piecewise-defined function](problem_14_piecewise_graph.png)
 
 ### 2. Split the integral at the point where the formula changes
 
@@ -47,7 +47,7 @@ At x = 1, the first expression approaches 2 and the second expression equals 2, 
 
 <div align="center" style="font-size:1.12em; margin:16px 0;">∫₋₁³ f(x) dx = 2 + 4 = 6</div>
 
-### 6. Verify geometrically
+### 6. Verify geometrically 
 
 The first region is a triangle with base 2 and height 2, so its area is <span style="display:inline-block; vertical-align:middle; text-align:center; white-space:nowrap; line-height:1.1;"><span style="display:block; padding:0 0.18em 0.06em; border-bottom:1px solid currentColor;">(1)</span><span style="display:block; padding:0.06em 0.18em 0;">(2)</span></span> × 2 × 2 = 2. The second region is a rectangle with width 2 and height 2, so its area is 2 × 2 = 4. Their total area is 2 + 4 = 6, agreeing with the integral.
 

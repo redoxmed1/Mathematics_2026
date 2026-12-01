@@ -26,11 +26,11 @@ The function y = |x| is even and is nonnegative. The two triangular regions are 
 
 **Graph of y = x:**
 
-![Graph of y = x](images/problem_12_linear_graph.png)
+![Graph of y = x](problem_12_linear_graph.png)
 
 **Graph of y = |x|:**
 
-![Graph of y = |x|](images/problem_12_absolute_graph.png)
+![Graph of y = |x|](problem_12_absolute_graph.png) 
 
 ### 2. Calculate the first integral
 

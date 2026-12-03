@@ -1,23 +1,49 @@
-## Question
+# Problem 2. Powers, Roots, and the Domain
 
-Compute $\int(2\sqrt{x}+3/x^2-x^{1/3})\,dx$, first rewriting powers and determining the original domain, then verify by differentiation.
+## Problem
+
+Compute
+
+<div align="center" style="font-size:1.12em; margin:16px 0;">∫ (2√x + <span style="display:inline-block; vertical-align:middle; text-align:center; white-space:nowrap; line-height:1.1;"><span style="display:block; padding:0 0.18em 0.06em; border-bottom:1px solid currentColor;">3</span><span style="display:block; padding:0.06em 0.18em 0;">x²</span></span> − x¹ᐟ³) dx</div>
+
+First rewrite the terms as powers, determine the domain of the original expression, and verify the result by differentiation.
+
+> **Why this problem:** it reinforces the power rule and reminds the student to keep track of the domain.
+
+---
 
 ## Solution
 
-The integrand can be written as
+### 1. Determine the domain
 
-$$2x^{1/2}+3x^{-2}-x^{1/3}.$$
+The square root requires x ≥ 0. The denominator x² must not be zero, so x ≠ 0. The cube root is defined for every real number. Therefore, the domain of the complete integrand is
 
-The square root requires $x\geq0$, while the term $3/x^2$ requires $x\ne0$. Their intersection is therefore $x>0$, which is the domain of the original expression.
+<div align="center" style="font-size:1.12em; margin:16px 0;">x > 0</div>
 
-Applying the power rule term by term,
+### 2. Rewrite using powers
 
-$$\int\left(2x^{1/2}+3x^{-2}-x^{1/3}\right)dx
-=\frac43x^{3/2}-\frac3x-\frac34x^{4/3}+C.$$
+<div align="center" style="font-size:1.12em; margin:16px 0;">2x¹ᐟ² + 3x⁻² − x¹ᐟ³</div>
 
-On differentiating,
+### 3. Integrate term by term
 
-$$\left(\frac43x^{3/2}-\frac3x-\frac34x^{4/3}+C\right)'
-=2x^{1/2}+3x^{-2}-x^{1/3},$$
+<div align="center" style="font-size:1.12em; margin:16px 0;">∫ 2x¹ᐟ² dx = 2 · <span style="display:inline-block; vertical-align:middle; text-align:center; white-space:nowrap; line-height:1.1;"><span style="display:block; padding:0 0.18em 0.06em; border-bottom:1px solid currentColor;">x³ᐟ²</span><span style="display:block; padding:0.06em 0.18em 0;">3/2</span></span> = <span style="display:inline-block; vertical-align:middle; text-align:center; white-space:nowrap; line-height:1.1;"><span style="display:block; padding:0 0.18em 0.06em; border-bottom:1px solid currentColor;">4</span><span style="display:block; padding:0.06em 0.18em 0;">3</span></span>x³ᐟ²</div>
 
-which recovers the integrand for $x>0$.
+<div align="center" style="font-size:1.12em; margin:16px 0;">∫ 3x⁻² dx = 3 · x⁻¹/(−1) = −3x⁻¹</div>
+
+<div align="center" style="font-size:1.12em; margin:16px 0;">∫ −x⁻¹ᐟ³ dx = −<span style="display:inline-block; vertical-align:middle; text-align:center; white-space:nowrap; line-height:1.1;"><span style="display:block; padding:0 0.18em 0.06em; border-bottom:1px solid currentColor;">x⁴ᐟ³</span><span style="display:block; padding:0.06em 0.18em 0;">4/3</span></span> = −<span style="display:inline-block; vertical-align:middle; text-align:center; white-space:nowrap; line-height:1.1;"><span style="display:block; padding:0 0.18em 0.06em; border-bottom:1px solid currentColor;">3</span><span style="display:block; padding:0.06em 0.18em 0;">4</span></span>x⁴ᐟ³</div>
+
+Combining the three antiderivatives gives
+
+<div align="center" style="font-size:1.12em; margin:16px 0;">F(x) = <span style="display:inline-block; vertical-align:middle; text-align:center; white-space:nowrap; line-height:1.1;"><span style="display:block; padding:0 0.18em 0.06em; border-bottom:1px solid currentColor;">4</span><span style="display:block; padding:0.06em 0.18em 0;">3</span></span>x³ᐟ² − 3x⁻¹ − <span style="display:inline-block; vertical-align:middle; text-align:center; white-space:nowrap; line-height:1.1;"><span style="display:block; padding:0 0.18em 0.06em; border-bottom:1px solid currentColor;">3</span><span style="display:block; padding:0.06em 0.18em 0;">4</span></span>x⁴ᐟ³ + C</div>
+
+### 4. Verify by differentiation
+
+Differentiate each term:
+
+<div align="center" style="font-size:1.12em; margin:16px 0;">F′(x) = 2x¹ᐟ² + 3x⁻² − x¹ᐟ³</div>
+
+This is exactly the original integrand. The antiderivative is therefore correct on the domain x > 0.
+
+---
+
+**Conclusion:** The complete family of antiderivatives is shown in the final equation above.

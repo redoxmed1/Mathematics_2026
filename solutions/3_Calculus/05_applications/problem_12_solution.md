@@ -116,7 +116,7 @@ The maximum floor area is 750 m².
 
 The graph below shows the area as a function of x over the feasible interval. The marked point is the maximum.
 
-![Objective function and maximum area] (problem_12_objective_graph.png)
+![Objective function and maximum area](problem_12_objective_graph.png)
 
 ### 8. Numerical verification near the optimum
 

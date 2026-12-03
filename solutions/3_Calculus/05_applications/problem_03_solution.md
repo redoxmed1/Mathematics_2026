@@ -32,7 +32,7 @@ Expanding,
 
 ![Cardboard sheet and corner cuts](problem_03_box_diagram.png)
 
-### 2. Determine the physical domain 
+### 2. Determine the physical domain
 
 All three dimensions must be positive:
 
@@ -71,20 +71,26 @@ The second derivative is
 
 <div align="center" style="margin:16px 0; font-size:1.08em;"><strong>V″(x) = 24x − 280</strong></div>
 
-At x ≈ 5.657,
+At the admissible critical point x = (35 − 5√13) / 3 ≈ 5.65741454089,
 
-<div align="center" style="margin:16px 0; font-size:1.08em;"><strong>V″(5.657) ≈ −144.23 < 0</strong></div>
+<div align="center" style="margin:16px 0; font-size:1.08em;"><strong>V″((35 − 5√13) / 3) = −40√13 ≈ −144.222051 < 0</strong></div>
 
 Therefore, the volume has a local maximum at this point. Also, the volume approaches zero at both ends of the physical interval, so this interior maximum is the absolute maximum.
 
-The maximum volume is approximately
+Substitute the exact critical value into the original volume function:
 
-<div align="center" style="margin:16px 0; font-size:1.08em;"><strong>V(5.657) ≈ 3033.1 cm³</strong></div>
+<div align="center" style="margin:16px 0; font-size:1.08em;"><strong>V<sub>max</sub> = V((35 − 5√13) / 3) = (35000 + 13000√13) / 27</strong></div>
 
-### Final result 
+Numerically,
 
-Cut squares with side length **x = (35 − 5√13)/3 ≈ 5.657 cm** from each corner. This produces the greatest possible box volume, approximately **3033.1 cm³**.
+<div align="center" style="margin:16px 0; font-size:1.08em;"><strong>V<sub>max</sub> ≈ 3032.30246596 cm³ ≈ 3032.30 cm³</strong></div>
+
+### Final result
+
+Cut squares with side length **x = (35 − 5√13)/3 ≈ 5.657 cm** from each corner. This produces the greatest possible box volume, approximately **3032.30 cm³**.
 
 ---
 
-**Conclusion:** The result has been checked using the mathematical conditions stated in the problem.
+**Numerical verification:** Using x = 5.65741454089 in V(x) = x(40 − 2x)(30 − 2x) gives V(x) ≈ 3032.30246596 cm³. Rounded to two decimal places, the maximum volume is **3032.30 cm³**.
+
+**Conclusion:** The optimal cut size is approximately 5.657 cm, and the corresponding maximum volume is approximately 3032.30 cm³.

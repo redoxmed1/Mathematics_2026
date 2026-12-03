@@ -28,7 +28,7 @@ The volume is the accumulation of these cross-sectional areas from x = 0 to x = 
 
 <div align="center" style="margin:16px 0; font-size:1.08em;"><strong>V = π∫₀⁴ (√x)² dx = π∫₀⁴ x dx</strong></div>
 
-![Region rotated about the x-axis] (problem_11_revolution_region.png)
+![Region rotated about the x-axis](problem_11_revolution_region.png)
 
 ### 2. Compute the volume
 
